@@ -973,3 +973,15 @@ register_storage({
     restore_node_timer = restore_node_timer,
     activate_spawners = activate_spawners,
 })
+
+local register_terraform = dofile(core.get_modpath("replace") .. "/terraform.lua")
+register_terraform({
+    pos1 = pos1,
+    pos2 = pos2,
+    sort_pos = sort_pos,
+    is_liquid_content_id = is_liquid_content_id,
+    make_shape_filter = make_shape_filter,
+    run_on_construct = run_on_construct,
+    activate_spawners = activate_spawners,
+    push_action = push_action,
+})
